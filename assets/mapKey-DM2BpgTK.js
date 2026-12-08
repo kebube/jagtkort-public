@@ -1,1 +1,0 @@
-import{c as n}from"./index-CoBXhsdj.js";let t;const a=Promise.race([fetch(`${n}/map-key`).then(e=>e.ok?e.json():{}).then(e=>t=e.dataforsyningen).catch(()=>{}),new Promise(e=>setTimeout(e,3e3))]);function i(e){return!t||!e.startsWith("https://api.dataforsyningen.dk/")?e:`${e}${e.includes("?")?"&":"?"}token=${encodeURIComponent(t)}`}export{a as mapKeyLoaded,i as withKey};
